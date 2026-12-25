@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Armaan%20Guha&fontColor=ffffff" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=180&section=header&text=Armaan%20Guha&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=180&section=header&text=Armaan%20Guha&fontColor=1f2328" width="100%" alt="Armaan Guha" />
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Deep+learning+%2B+cybersecurity;Paper+to+prototype+to+real+world;I+build+things+that+listen%2C+respond%2C+recognize" alt="Typing intro" />
 
@@ -11,7 +14,7 @@
 
 I'm a student at Delhi Public School Noida working on deep learning and cybersecurity.
 
-## 🚀 Projects
+## Projects
 
 | Project | What it is |
 |---|---|
@@ -20,16 +23,16 @@ I'm a student at Delhi Public School Noida working on deep learning and cybersec
 | [WClop](https://github.com/ogshrug/WClop) | Image, video, PDF and audio optimiser for Windows |
 | [Sneh](https://github.com/ogshrug/sneh-os) | Small, fast Arch Linux + Hyprland system for old machines |
 | [FlatDocScanner](https://github.com/ogshrug/FlatDocScanner) | On-device document and book scanner for Android |
-| AcousticLeakNet | CNN-based leak detection for water pipes, co-built with Aarav Gupta |
+| AcousticLeakNet | CNN-based leak detection for water pipes, co-built with [Aarav Gupta](https://github.com/AaravGupta17) |
 
-## 🏆 Highlights
+## Highlights
 
-- 🏅 GENIUS Olympiad 2026 Finalist (AcousticLeakNet)
-- 📄 Ferrite received an Honorable Mention from the Columbia Junior Science Journal
-- 🛡️ Cyber Security Intern, Gurugram Police (GPCSSI)
-- 💻 President of eSpice, my school's IT club
+- GENIUS Olympiad 2026 Finalist (AcousticLeakNet)
+- Ferrite received an Honorable Mention from the Columbia Junior Science Journal
+- Cyber Security Intern, Gurugram Police (GPCSSI)
+- President of eSpice, my school's IT club
 
-## 🧰 Tools
+## Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,c,cs,kotlin,ts,pytorch,linux,arch" />
