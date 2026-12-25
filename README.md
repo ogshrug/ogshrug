@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=180&section=header&text=Armaan%20Guha&fontColor=ffffff" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=180&section=header&text=Armaan%20Guha&fontColor=1f2328" width="100%" alt="Armaan Guha" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=bdcde1&height=180&section=header&text=Armaan%20Guha&fontColor=0d1117" width="100%" alt="Armaan Guha" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Deep+learning+%2B+cybersecurity;Paper+to+prototype+to+real+world;I+build+things+that+listen%2C+respond%2C+recognize" alt="Typing intro" />
 
