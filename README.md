@@ -34,10 +34,3 @@ I'm a student at Delhi Public School Noida working on deep learning and cybersec
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,c,cs,kotlin,ts,pytorch,linux,arch" />
 </p>
-
-## 📊 Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ogshrug&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ogshrug&layout=compact&theme=tokyonight" height="160" />
-</p>
